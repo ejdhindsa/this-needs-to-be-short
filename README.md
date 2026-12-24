@@ -31,7 +31,7 @@ Part of the [unwreck.dev](https://unwreck.dev) project ecosystem.
 - Click analytics are available through a paginated endpoint with referral-source breakdown (the frontend dashboard for this is still in progress; see [Status](#status)).
 - QR codes are generated client-side, with a one-click PNG download.
 - No accounts, no login: link history lives in the browser via local storage.
-- Light and dark themes, built from `@unwreck/core` design tokens and the View Transitions API.
+- Three themes, Unmown, Unburnt and Unlit, each with a light and a dark mode, built from `@unwreck/core` design tokens and the View Transitions API.
 - Rate limiting on the API (50 requests/minute) with true client IP preservation to keep abuse at bay.
 
 ## Architecture
