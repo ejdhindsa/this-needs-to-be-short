@@ -2,6 +2,7 @@
 import { Cable } from "@lucide/vue";
 import { RouterLink } from "vue-router";
 import { Routes } from "../enums/enums";
+import PalettePicker from "./PalettePicker.vue";
 import Theme from "./Theme.vue";
 </script>
 
@@ -29,6 +30,7 @@ import Theme from "./Theme.vue";
       </RouterLink>
 
       <div class="headerActions">
+        <PalettePicker />
         <Theme />
       </div>
     </div>
